@@ -1,1 +1,12 @@
-{"v":3,"status":"setup"}
+{
+  "v": 3,
+  "rev": "2026-11-30a",
+  "voice": "en_GB-northern_english_male-medium",
+  "cases": {
+    "speckled-band": {
+      "bytes": 2925208,
+      "clips": 313,
+      "parts": 4
+    }
+  }
+}
